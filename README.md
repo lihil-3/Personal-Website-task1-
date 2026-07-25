@@ -26,6 +26,7 @@ project/
 │── css/
 │   └── style.css
 └── README.md
+```
 
 ## How to Run
 1. Download or clone the repository.
